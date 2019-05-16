@@ -7,28 +7,5 @@ Bartosz: Mariusz: Rafał:
 Michał: Przepraszam, czy Pan się zesrał?
 Odpowiedzi:
 Tak, a o co chodzi? ~ Michał
-Hahaha 
-17.05.2019
-Problemy:
-Bartosz: Mariusz: Rafał: Michał:
-Odpowiedzi:
-18.05.2019
-Problemy:
-Bartosz: Mariusz: Rafał: Michał:
-Odpowiedzi:
-19.05.2019
-Problemy:
-Bartosz: Mariusz: Rafał: Michał:
-Odpowiedzi:
-20.05.2019
-Problemy:
-Bartosz: Mariusz: Rafał: Michał:
-Odpowiedzi:
-21.05.2019
-Problemy:
-Bartosz: Mariusz: Rafał: Michał:
-Odpowiedzi:
-22.05.2019
-Problemy:
-Bartosz: Mariusz: Rafał: Michał:
-Odpowiedzi:
+
+Po zadaniu pytania oddzielamy go od reszty, a odpowiedzi zawsze podpisujemy!
