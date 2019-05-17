@@ -1,4 +1,6 @@
 17.05.2019
 Problemy:
-Bartosz: Mariusz: Rafał: Michał:
+Bartosz: Mariusz: 
+Rafał: Czy mogę sobie przypisać zadanie Michała In Progress? Na jakim etapie ono jest?
+Michał:
 Odpowiedzi:
